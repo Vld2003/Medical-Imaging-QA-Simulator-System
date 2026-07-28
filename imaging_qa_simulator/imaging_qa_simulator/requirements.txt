@@ -1,0 +1,7 @@
+streamlit>=1.32
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+opencv-python-headless>=4.8
+pillow>=10.0
+pydicom>=2.4
